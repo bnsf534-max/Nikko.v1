@@ -1,0 +1,252 @@
+{
+  "clonedAt": "2026-12-17T02:37:54.926Z",
+  "rootUrl": "https://niko-fake-robux.ai.studio/login",
+  "host": "niko-fake-robux.ai.studio",
+  "title": "Roblox Home",
+  "rewrittenLinks": true,
+  "totalFiles": 22,
+  "files": [
+    {
+      "id": "602f333",
+      "localPath": "login/index.html",
+      "originalUrl": "https://niko-fake-robux.ai.studio/login",
+      "category": "html",
+      "mimeType": "text/html",
+      "size": 1608,
+      "status": 200,
+      "discoveredFrom": "Root URL",
+      "isText": true
+    },
+    {
+      "id": "b899ec9",
+      "localPath": "favicon.ico",
+      "originalUrl": "https://niko-fake-robux.ai.studio/favicon.ico",
+      "category": "html",
+      "mimeType": "text/html",
+      "size": 1593,
+      "status": 200,
+      "discoveredFrom": "Site Metadata",
+      "isText": true
+    },
+    {
+      "id": "d5d7287",
+      "localPath": "sitemap.xml",
+      "originalUrl": "https://niko-fake-robux.ai.studio/sitemap.xml",
+      "category": "html",
+      "mimeType": "text/html",
+      "size": 1593,
+      "status": 200,
+      "discoveredFrom": "Site Metadata",
+      "isText": true
+    },
+    {
+      "id": "c803c14",
+      "localPath": "robots.txt",
+      "originalUrl": "https://niko-fake-robux.ai.studio/robots.txt",
+      "category": "html",
+      "mimeType": "text/html",
+      "size": 1593,
+      "status": 200,
+      "discoveredFrom": "Site Metadata",
+      "isText": true
+    },
+    {
+      "id": "c9feed9",
+      "localPath": "apple-touch-icon.png",
+      "originalUrl": "https://niko-fake-robux.ai.studio/apple-touch-icon.png",
+      "category": "image",
+      "mimeType": "image/png",
+      "size": 1056,
+      "status": 200,
+      "discoveredFrom": "https://niko-fake-robux.ai.studio/login",
+      "isText": false
+    },
+    {
+      "id": "dad235d",
+      "localPath": "icon.svg",
+      "originalUrl": "https://niko-fake-robux.ai.studio/icon.svg",
+      "category": "image",
+      "mimeType": "image/svg+xml",
+      "size": 352,
+      "status": 200,
+      "discoveredFrom": "https://niko-fake-robux.ai.studio/login",
+      "isText": true
+    },
+    {
+      "id": "691bcb7",
+      "localPath": "assets/index-BlmcmMDf.css",
+      "originalUrl": "https://niko-fake-robux.ai.studio/assets/index-BlmcmMDf.css",
+      "category": "css",
+      "mimeType": "text/css",
+      "size": 118995,
+      "status": 200,
+      "discoveredFrom": "https://niko-fake-robux.ai.studio/login",
+      "isText": true
+    },
+    {
+      "id": "5798c44",
+      "localPath": "assets/index-CbLSCyDF.js",
+      "originalUrl": "https://niko-fake-robux.ai.studio/assets/index-CbLSCyDF.js",
+      "category": "js",
+      "mimeType": "application/javascript",
+      "size": 772820,
+      "status": 200,
+      "discoveredFrom": "https://niko-fake-robux.ai.studio/login",
+      "isText": true
+    },
+    {
+      "id": "2956dbd",
+      "localPath": "_external/fonts.googleapis.com/css2_e0b5c1a.css",
+      "originalUrl": "https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,200..900;1,9..40,200..900&family=Outfit:wght@200;400;600;700;900&family=Plus+Jakarta+Sans:wght@200;400;500;600;700;800&display=swap",
+      "category": "css",
+      "mimeType": "text/css",
+      "size": 15766,
+      "status": 200,
+      "discoveredFrom": "https://niko-fake-robux.ai.studio/login",
+      "isText": true
+    },
+    {
+      "id": "331d8c4",
+      "localPath": "assets/logos/roblox-plus-logo.png",
+      "originalUrl": "https://niko-fake-robux.ai.studio/assets/logos/roblox-plus-logo.png",
+      "category": "image",
+      "mimeType": "image/png",
+      "size": 3052,
+      "status": 200,
+      "discoveredFrom": "assets/index-BlmcmMDf.css",
+      "isText": false
+    },
+    {
+      "id": "a68d16a",
+      "localPath": "assets/logos/robux-logo.png",
+      "originalUrl": "https://niko-fake-robux.ai.studio/assets/logos/robux-logo.png",
+      "category": "image",
+      "mimeType": "image/png",
+      "size": 8593,
+      "status": 200,
+      "discoveredFrom": "assets/index-BlmcmMDf.css",
+      "isText": false
+    },
+    {
+      "id": "19cd8a1",
+      "localPath": "assets/logos/roblox-wordmark.png",
+      "originalUrl": "https://niko-fake-robux.ai.studio/assets/logos/roblox-wordmark.png",
+      "category": "image",
+      "mimeType": "image/png",
+      "size": 6026,
+      "status": 200,
+      "discoveredFrom": "assets/index-BlmcmMDf.css",
+      "isText": false
+    },
+    {
+      "id": "0deec9a",
+      "localPath": "_external/fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZ2IHSeH.woff2",
+      "originalUrl": "https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZ2IHSeH.woff2",
+      "category": "font",
+      "mimeType": "font/woff2",
+      "size": 31292,
+      "status": 200,
+      "discoveredFrom": "_external/fonts.googleapis.com/css2_e0b5c1a.css",
+      "isText": false
+    },
+    {
+      "id": "3ac2a37",
+      "localPath": "_external/fonts.gstatic.com/s/dmsans/v17/rP2Fp2ywxg089UriCZa4ET-DNl0.woff2",
+      "originalUrl": "https://fonts.gstatic.com/s/dmsans/v17/rP2Fp2ywxg089UriCZa4ET-DNl0.woff2",
+      "category": "font",
+      "mimeType": "font/woff2",
+      "size": 40840,
+      "status": 200,
+      "discoveredFrom": "_external/fonts.googleapis.com/css2_e0b5c1a.css",
+      "isText": false
+    },
+    {
+      "id": "aa40199",
+      "localPath": "_external/fonts.gstatic.com/s/dmsans/v17/rP2Fp2ywxg089UriCZa4Hz-D.woff2",
+      "originalUrl": "https://fonts.gstatic.com/s/dmsans/v17/rP2Fp2ywxg089UriCZa4Hz-D.woff2",
+      "category": "font",
+      "mimeType": "font/woff2",
+      "size": 76248,
+      "status": 200,
+      "discoveredFrom": "_external/fonts.googleapis.com/css2_e0b5c1a.css",
+      "isText": false
+    },
+    {
+      "id": "0d022d3",
+      "localPath": "_external/fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHQ.woff2",
+      "originalUrl": "https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHQ.woff2",
+      "category": "font",
+      "mimeType": "font/woff2",
+      "size": 62724,
+      "status": 200,
+      "discoveredFrom": "_external/fonts.googleapis.com/css2_e0b5c1a.css",
+      "isText": false
+    },
+    {
+      "id": "a7cc23d",
+      "localPath": "_external/fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+      "originalUrl": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+      "category": "font",
+      "mimeType": "font/woff2",
+      "size": 32292,
+      "status": 200,
+      "discoveredFrom": "_external/fonts.googleapis.com/css2_e0b5c1a.css",
+      "isText": false
+    },
+    {
+      "id": "5d7fe0c",
+      "localPath": "_external/fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJuktqQ4E.woff2",
+      "originalUrl": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJuktqQ4E.woff2",
+      "category": "font",
+      "mimeType": "font/woff2",
+      "size": 14808,
+      "status": 200,
+      "discoveredFrom": "_external/fonts.googleapis.com/css2_e0b5c1a.css",
+      "isText": false
+    },
+    {
+      "id": "da7299f",
+      "localPath": "_external/fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko50yyygA.woff2",
+      "originalUrl": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko50yyygA.woff2",
+      "category": "font",
+      "mimeType": "font/woff2",
+      "size": 8352,
+      "status": 200,
+      "discoveredFrom": "_external/fonts.googleapis.com/css2_e0b5c1a.css",
+      "isText": false
+    },
+    {
+      "id": "a663ee5",
+      "localPath": "_external/fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko40yyygA.woff2",
+      "originalUrl": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko40yyygA.woff2",
+      "category": "font",
+      "mimeType": "font/woff2",
+      "size": 21728,
+      "status": 200,
+      "discoveredFrom": "_external/fonts.googleapis.com/css2_e0b5c1a.css",
+      "isText": false
+    },
+    {
+      "id": "eef1fb2",
+      "localPath": "_external/fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko70yyygA.woff2",
+      "originalUrl": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko70yyygA.woff2",
+      "category": "font",
+      "mimeType": "font/woff2",
+      "size": 1716,
+      "status": 200,
+      "discoveredFrom": "_external/fonts.googleapis.com/css2_e0b5c1a.css",
+      "isText": false
+    },
+    {
+      "id": "15c3eb2",
+      "localPath": "_external/fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yw.woff2",
+      "originalUrl": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yw.woff2",
+      "category": "font",
+      "mimeType": "font/woff2",
+      "size": 27348,
+      "status": 200,
+      "discoveredFrom": "_external/fonts.googleapis.com/css2_e0b5c1a.css",
+      "isText": false
+    }
+  ]
+}
